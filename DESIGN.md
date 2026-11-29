@@ -67,7 +67,7 @@ skyrimnet-plugin-examples/
 │   ├── cpp/PublicAPI.h, PublicAPIMemoryQuery.h, PublicAPIDiaryQuery.h
 │   └── papyrus/SkyrimNetApi.psc    (+ any other SkyrimNet .psc an example compiles against)
 ├── third_party/papyrus-headers/    Vanilla + PapyrusUtil headers needed to compile
-├── vcpkg-ports/commonlibsse-ng/    Overlay port: MinLL/CommonLibVR (ng), same pinned commit as Core
+├── vcpkg-ports/commonlibsse-ng/    Overlay port: FatelessAI/CommonLibVR (ng), same pinned commit as Core
 ├── docs/
 │   ├── getting-started.md
 │   ├── choosing-an-integration-path.md   Papyrus vs C++, flowchart
@@ -184,7 +184,7 @@ Demonstrates:
 ## Example 03: C++ SKSE plugin
 
 Theme: "Native Senses", an SKSE plugin that gives NPCs native-computed context and actions.
-DLL `ExampleNative.dll` built on `MinLL/CommonLibVR` (`ng`) through the vcpkg overlay port, one DLL
+DLL `ExampleNative.dll` built on `FatelessAI/CommonLibVR` (`ng`) through the vcpkg overlay port, one DLL
 for SE, AE and VR. Manifest id `example.cpp-native` for its prompt layer.
 
 ```

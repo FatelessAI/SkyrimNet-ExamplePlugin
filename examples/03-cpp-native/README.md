@@ -2,7 +2,7 @@
 
 An SKSE plugin that talks to SkyrimNet through its C++ API: decorators, a category of actions, a
 dialogue event callback, a memory query and an event with a chosen audience. Built on CommonLibSSE-NG
-(the [MinLL/CommonLibVR](https://github.com/MinLL/CommonLibVR) `ng` branch, MIT), one DLL for SE,
+(the [FatelessAI/CommonLibVR](https://github.com/FatelessAI/CommonLibVR) `ng` branch, MIT), one DLL for SE,
 AE and VR.
 
 Theme: native senses. NPCs know how full their purse is, remember who has been chatty, can toss
