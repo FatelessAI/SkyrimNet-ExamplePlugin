@@ -1,13 +1,13 @@
 vcpkg_check_linkage(ONLY_STATIC_LIBRARY)
 
 
-# MinLL/CommonLibVR: our MIT continuation of CommonLibSSE NG, branched from v4.39.3 (the last MIT release of
+# FatelessAI/CommonLibVR: our MIT continuation of CommonLibSSE NG, branched from v4.39.3 (the last MIT release of
 # alandtse/CommonLibVR; upstream is GPL-3.0 from v5.0.0, which is not compatible with the Skyrim EULA). 4.39.5 adds
 # Skyrim SE 1.7.99 / 1.7.104 support derived from the binaries and address library files. Pinned by commit SHA;
-# SHA512 is of https://github.com/MinLL/CommonLibVR/archive/<REF>.tar.gz.
+# SHA512 is of https://github.com/FatelessAI/CommonLibVR/archive/<REF>.tar.gz.
 vcpkg_from_github(
     OUT_SOURCE_PATH SOURCE_PATH
-    REPO MinLL/CommonLibVR
+    REPO FatelessAI/CommonLibVR
     REF 550cc4fb9114649dcf526d1f3d73d710c5d7003b
     SHA512 a053d852b682d597acc9e7684740ab95f212e79542265a3e379ff0132bb333592051ddaa2ffc81b1f85fdbda080afe360f5dc7a54d15d1aa7982a98865ce7243
     HEAD_REF ng
